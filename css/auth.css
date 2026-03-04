@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Quicksand';
+    src: url('../fonts/Quicksand-VariableFont_wght.ttf') format('truetype');
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #bfd3f1, #f3e8f4, #e2c6fa);
+    background-attachment: fixed;
+    color: #3a2f4f;
+    font-family: Quicksand;
+}
+
+.header {
+    width: 100%;
+    height: 70px;
+    background-color: rgba(242, 242, 242, 0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+}
+
+.logo img {
+    width: 120px;
+    height: 60px;
+}
+
+.container {
+    width: 50%;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 35px;
+}
+
+.title {
+    font-size: 44px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: all 0.5s;
+}
+
+.inp input {
+    border: none;
+    border-bottom: 1px solid #3a2f4f;
+    background: none;
+    padding: 5px;
+    width: 100%;
+}
+
+.inp input:focus {
+    outline: none;
+    border-bottom: 2px solid #4b3969;
+}
+
+.btn {
+    border: none;
+    border-radius: 30px;
+    padding: 10px;
+    color: white;
+    background: linear-gradient(to bottom, #aa8fac 0%, #4b3969 85%, #271e36 100%);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 14px rgba(39, 30, 54, 0.35);
+}
+
+.btn:hover {
+    background: linear-gradient(to bottom, #ffffff, #9b6fe8);
+    transform: translateY(-2px);
+    color: #3a2f4f;
+}
+
+.inp {
+    position: relative;
+    width: 100%;
+}
+
+.inp i {
+    position: absolute;
+    right: 5px;
+    top: 8px;
+    font-size: small;
+}
+
+.remember label,
+.remember input {
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+form p a {
+    color: #aa8fac;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+form p a:hover {
+    color: #4b3969;
+}
